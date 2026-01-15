@@ -1,0 +1,5 @@
+{
+  "name": "SchoolSync - Digital Gradebook",
+  "description": "A comprehensive school management system for teachers and students to track grades and homework with persistent storage.",
+  "requestFramePermissions": []
+}
